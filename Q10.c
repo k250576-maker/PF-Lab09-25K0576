@@ -17,9 +17,6 @@ int main() {
     printf("Element at (1,0) using negative indexing: %d\n", *(ptr2 - 4)); //skips back 4 elements to reach 1st element
 
     printf("Elements divisible by 3:\n");
-    if(*ptr % 3 == 0) { //for 1st element check
-        printf("%d ", *ptr);
-    }
     for (int i = 0; i < 12; i++) {
         if (*(ptr + i) % 3 == 0) {
             printf("%d ", *(ptr + i));
@@ -32,4 +29,5 @@ int main() {
 
     return 0;
 }
+
 
